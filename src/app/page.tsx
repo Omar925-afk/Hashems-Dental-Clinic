@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CLINIC } from "@/lib/clinicData";
 import BookingForm from "@/components/BookingForm";
 import FaqAccordion from "@/components/FaqAccordion";
@@ -52,8 +53,15 @@ export default function HomePage() {
           </div>
 
           <div className="md:col-span-5">
-            <div className="aspect-[4/3] w-full rounded-2xl bg-sage-light border border-sage/20 flex items-center justify-center p-6 text-center text-sm text-sage-dark">
-              [صورة حقيقية للعيادة أو الطبيب — WebP/AVIF بأبعاد 800x600]
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-sage/20 bg-sage-light">
+              <Image
+                alt="دكتور يعالج مريضاً داخل Hashems Dental Clinic في مدينة نصر"
+                className="object-cover object-center"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 45vw"
+                src="/images/clinic-hero.jpg"
+              />
             </div>
           </div>
         </div>
