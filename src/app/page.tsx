@@ -103,8 +103,14 @@ export default function HomePage() {
       <section className="bg-white border-y border-charcoal/10">
         <div className="mx-auto max-w-5xl px-4 py-12 grid gap-8 md:grid-cols-12 md:items-center">
           <div className="md:col-span-4">
-            <div className="aspect-square rounded-2xl bg-sand border border-charcoal/10 flex items-center justify-center p-4 text-center text-sm text-charcoal-muted">
-              [صورة حقيقية للطبيب]
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-charcoal/10 bg-sand">
+              <Image
+                alt="د. محمد هاشم أثناء عمله داخل Hashems Dental Clinic"
+                className="object-cover object-top"
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
+                src="/images/doctor.jpg"
+              />
             </div>
           </div>
           <div className="md:col-span-8">
